@@ -33,11 +33,14 @@ Rest versus setup time | After an exercise’s last set, classify the first minu
 Deleting an exercise | Remove it from normal selection while retaining the information required by historical sessions.
 
 Delivery approach
+
 For each ticket, implement a complete path through database → repository → ViewModel → screen → history/reporting, rather than adding disconnected UI controls first.
+
 Use these completion checks where applicable:
 - Existing workouts and history survive the database migration.
 - New values save, reload, and appear correctly in history.
 - Template changes do not unexpectedly alter completed sessions.
 - Pause/resume and reopening the app preserve timing and entered data.
 - Relevant screens remain usable in portrait, landscape, and with the keyboard open.
+
 The next development batch should be Tickets 1–4. They establish the data structure and deliver the highest-value remaining improvements: reusable equipment settings, easier workout reuse, and meaningful notes and training focus.
