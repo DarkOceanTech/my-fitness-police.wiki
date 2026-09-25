@@ -1,8 +1,6 @@
 Welcome to the my-fitness-police wiki!
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 ID | App area | Task and completion criteria
 -- | -- | --
 P1-01 | Active Workout / Reports | Correct the selected exercise without losing data. Replace an incorrectly selected exercise while preserving sets, weights, reps, RPE, notes, and timing.
@@ -18,13 +16,6 @@ P1-10 | Active Workout / Reports | Add workout and end-of-session notes. Store n
 P1-11 | Data documentation | Document the current capture model. Produce an ERD, table inventory, and field dictionary covering units, relationships, planned versus actual values, and active/break/setup timing.
 P1-12 | User research / Dispatch / Reports | Identify the essential data and displays. Confirm what lifters need to enter during a workout and what they need to review afterward; use this to guide subsequent fields and charts.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 ID | App area | Task and completion criteria
 -- | -- | --
 P2-01 | Academy | Review Exercise → Workout → Plan. Define each item’s purpose, what it owns, and how changes propagate before expanding template behavior.
@@ -42,13 +33,6 @@ P2-12 | Notes | Support note tags and reminders. Recognize tags such as #nextwor
 P2-13 | Armory → Learning/training | Add RPE guidance. Explain the rating scale and link to it from RPE selectors.
 P2-14 | App-wide performance | Improve long-list loading. Lazy-load exercise lists while preserving search, filters, selections, and scroll position.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 ID | App area | Task and completion criteria
 -- | -- | --
 P3-01 | Academy → Exercise creation | Add AI-assisted exercise entry. Suggest names and anatomical target muscles for the user to review before saving.
@@ -61,6 +45,3 @@ P3-07 | Administration | Add a police news feed. Organize obituaries, awards, an
 P3-08 | Web companion | Create a spreadsheet-style exercise editor. Support editing the exercise catalog’s full set of fields.
 P3-09 | Architecture documentation | Create C4 diagrams. Document the system context, Android app, storage, and planned external services.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
