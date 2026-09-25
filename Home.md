@@ -1,5 +1,6 @@
-Welcome to the my-fitness-police wiki!
+Welcome to the myFitnessPolice wiki!
 
+P1 tasks should be completed first. They address mistakes made during training and reduce interruptions to data entry.
 
 ID | App area | Task and completion criteria
 -- | -- | --
@@ -15,6 +16,8 @@ P1-09 | Active Workout | Save live changes back to a template. Offer Update temp
 P1-10 | Active Workout / Reports | Add workout and end-of-session notes. Store notes against the correct workout/session and make them available in history.
 P1-11 | Data documentation | Document the current capture model. Produce an ERD, table inventory, and field dictionary covering units, relationships, planned versus actual values, and active/break/setup timing.
 P1-12 | User research / Dispatch / Reports | Identify the essential data and displays. Confirm what lifters need to enter during a workout and what they need to review afterward; use this to guide subsequent fields and charts.
+
+P2 tasks extend the logging workflow and make workouts easier to prepare and reuse.
 
 ID | App area | Task and completion criteria
 -- | -- | --
@@ -32,6 +35,8 @@ P2-11 | Academy → Plans | Add weekly and monthly plan views. Show scheduled pl
 P2-12 | Notes | Support note tags and reminders. Recognize tags such as #nextworkout, allow filtering, and define how reminders appear in a later session.
 P2-13 | Armory → Learning/training | Add RPE guidance. Explain the rating scale and link to it from RPE selectors.
 P2-14 | App-wide performance | Improve long-list loading. Lazy-load exercise lists while preserving search, filters, selections, and scroll position.
+
+P3 tasks expand the catalog, supporting tools, and community features.
 
 ID | App area | Task and completion criteria
 -- | -- | --
