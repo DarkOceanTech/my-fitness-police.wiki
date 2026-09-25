@@ -2,7 +2,7 @@ Welcome to the myFitnessPolice wiki!
 
 P1 tasks should be completed first. They address mistakes made during training and reduce interruptions to data entry.
 
-Priority ID | App area | Task and completion criteria
+Priority | App area | Task and completion criteria
 -- | -- | --
 P1-01 | Active Workout / Reports | Correct the selected exercise without losing data. Replace an incorrectly selected exercise while preserving sets, weights, reps, RPE, notes, and timing.
 P1-02 | Academy → Plans | Prevent overlapping workouts. Disable Start training while a session is active and provide a way to return to that session.
@@ -19,7 +19,7 @@ P1-12 | User research / Dispatch / Reports | Identify the essential data and dis
 
 P2 tasks extend the logging workflow and make workouts easier to prepare and reuse.
 
-Priority ID | App area | Task and completion criteria
+Priority | App area | Task and completion criteria
 -- | -- | --
 P2-01 | Academy | Review Exercise → Workout → Plan. Define each item’s purpose, what it owns, and how changes propagate before expanding template behavior.
 P2-02 | Academy → Exercises / Templates | Save reusable Set Groups. Save, name, and apply a group of prescribed sets without re-entering every row.
@@ -38,7 +38,7 @@ P2-14 | App-wide performance | Improve long-list loading. Lazy-load exercise lis
 
 P3 tasks expand the catalog, supporting tools, and community features.
 
-Priority ID | App area | Task and completion criteria
+Priority | App area | Task and completion criteria
 -- | -- | --
 P3-01 | Academy → Exercise creation | Add AI-assisted exercise entry. Suggest names and anatomical target muscles for the user to review before saving.
 P3-02 | Academy → Exercise information | Create original instructional images. Add consistent, step-by-step visuals to exercise information pages.
