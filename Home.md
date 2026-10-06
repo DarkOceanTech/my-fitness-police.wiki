@@ -1,4 +1,4 @@
-# myFitnessPolice
+# myFitness Police
 
 **Plan your training. Log your work. Track your progress.**
 
@@ -6,7 +6,7 @@
 
 [Repository](https://github.com/DarkOceanTech/my-fitness-police) · [README](https://github.com/DarkOceanTech/my-fitness-police/blob/main/README.md) · [Project Board](https://github.com/orgs/DarkOceanTech/projects/3) · [Issues](https://github.com/DarkOceanTech/my-fitness-police/issues)
 
-## Overview
+# Overview
 
 myFitnessPolice is an Android-first strength and fitness tracking application built around reusable workouts, training plans, and detailed session recording.
 
