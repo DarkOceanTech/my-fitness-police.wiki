@@ -8,7 +8,7 @@
 
 # Overview
 
-myFitnessPolice is an Android-first strength and fitness tracking application built around reusable workouts, training plans, and detailed session recording.
+myFitnessPolice is an local-first strength and fitness tracking application built around reusable workouts, training plans, and detailed session recording.
 
 The app combines a police-inspired visual theme with practical tools for preparing exercises, recording sets and results, reproducing equipment positions, and reviewing progress. Its central goal is accurate data capture during training and useful information afterward.
 
